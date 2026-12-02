@@ -17,7 +17,7 @@ export function DeviceFrame({
   className?: string;
 }) {
   const desktopSizeClass = fitViewport
-    ? "md:w-[390px] md:h-[min(844px,calc(100dvh-5.75rem))] md:min-h-[540px]"
+    ? "md:w-[390px] md:h-[min(844px,calc(100dvh-7rem))] md:min-h-[540px]"
     : "md:w-[390px] md:h-[844px]";
 
   return (

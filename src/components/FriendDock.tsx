@@ -232,7 +232,7 @@ function DockFriendAvatar({
               isSplitMode
                 ? `Toggle ${contact.shortName} on selected item (${isSplitSelected ? "included" : "not included"})`
                 : isPinned
-                  ? `${contact.name}, current share ${formatTaka(total)}. Always seated on every meal.`
+                  ? `${contact.name}${contact.isSelf ? ", Website Owner" : ""}, current share ${formatTaka(total)}. Always seated on every meal.`
                   : `${contact.name}, current share ${formatTaka(total)}. Hold to remove.`
             }
             className="touch-no-callout relative w-12 h-12 rounded-full flex items-center justify-center font-sans text-[0.8125rem] font-bold border-2 cursor-pointer select-none transition-shadow"

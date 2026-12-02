@@ -2,28 +2,28 @@ import type { Contact, Receipt, ReceiptConfigState, SplitSnapshot } from "@/type
 
 export const COLLECTOR_BKASH_HANDLE = "bKash · 01778590696";
 
-export const PINNED_FRIEND_IDS: readonly string[] = ["rafi", "oishee"];
+export const PINNED_FRIEND_IDS: readonly string[] = ["oishee", "rafi"];
 
 export const DEFAULT_CONTACTS: Contact[] = [
   {
-    id: "rafi",
-    name: "Rafi (You)",
-    shortName: "Rafi",
-    initials: "RF",
-    color: "#E5484D",
-    colorName: "Vermilion",
+    id: "oishee",
+    name: "Oishee (You)",
+    shortName: "Oishee",
+    initials: "OI",
+    color: "#8B5CF6",
+    colorName: "Violet",
     paymentHandle: COLLECTOR_BKASH_HANDLE,
     isSelf: true,
     isPinned: true,
   },
   {
-    id: "oishee",
-    name: "Oishee",
-    shortName: "Oishee",
-    initials: "OI",
-    color: "#8B5CF6",
-    colorName: "Violet",
-    paymentHandle: "Nagad · 01816-339420",
+    id: "rafi",
+    name: "Rafi",
+    shortName: "Rafi",
+    initials: "RF",
+    color: "#E5484D",
+    colorName: "Vermilion",
+    paymentHandle: "Nagad · 01714-382910",
     isPinned: true,
   },
   {
@@ -91,7 +91,7 @@ export const DEFAULT_CONTACTS: Contact[] = [
   },
 ];
 
-export const DEFAULT_ACTIVE_FRIEND_IDS: string[] = ["rafi", "oishee", "sadaf"];
+export const DEFAULT_ACTIVE_FRIEND_IDS: string[] = ["oishee", "rafi", "sadaf"];
 
 export const PRESET_RECEIPTS: Receipt[] = [
   {

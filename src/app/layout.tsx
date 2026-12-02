@@ -16,9 +16,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SplitTap — Tactile Group Bill Splitter",
+  title: "SplitTap — by Oishee",
   description:
-    "Gesture-based group bill splitter designed for a Human-Computer Interaction showcase.",
+    "Tactile gesture-based group bill splitter owned by Oishee, designed for a Human-Computer Interaction showcase.",
 };
 
 export const viewport: Viewport = {

@@ -218,7 +218,7 @@ export function SettlementDeck() {
       serviceChargeRate: config.serviceChargeRate,
       tipRate: config.tipRate,
       feeSplitMode: config.feeSplitMode,
-      collectorName: collector?.shortName ?? "Rafi",
+      collectorName: collector?.shortName ?? "Oishee",
       collectorHandle: COLLECTOR_BKASH_HANDLE,
     });
 
@@ -457,9 +457,16 @@ export function SettlementDeck() {
                               {fs.contact.initials}
                             </span>
                             <div className="min-w-0">
-                              <h2 className="text-[0.9375rem] font-bold leading-tight truncate">
-                                {fs.contact.name}
-                              </h2>
+                              <div className="flex items-center gap-1.5 min-w-0">
+                                <h2 className="text-[0.9375rem] font-bold leading-tight truncate">
+                                  {fs.contact.name}
+                                </h2>
+                                {fs.contact.isSelf ? (
+                                  <span className="shrink-0 rounded-full border border-current/35 bg-black/15 px-1.5 py-0.5 font-mono text-[0.5625rem] font-bold uppercase tracking-wider leading-none">
+                                    Owner
+                                  </span>
+                                ) : null}
+                              </div>
                               <p className="font-mono text-[0.625rem] opacity-85 truncate tabular-nums">
                                 {fs.contact.paymentHandle}
                               </p>

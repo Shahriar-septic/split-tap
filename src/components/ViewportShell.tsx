@@ -231,15 +231,21 @@ export function ViewportShell({ children }: { children: React.ReactNode }) {
           </div>
         </>
       ) : (
-        <DeviceFrame
-          statusTime={statusTime}
-          screenId="splittap-device-screen"
-          fitViewport
-        >
-          <main className="flex-1 min-h-0 flex flex-col overflow-hidden">
-            {children}
-          </main>
-        </DeviceFrame>
+        <div className="h-full w-full md:h-auto md:w-auto flex flex-col items-center">
+          <DeviceFrame
+            statusTime={statusTime}
+            screenId="splittap-device-screen"
+            fitViewport
+          >
+            <main className="flex-1 min-h-0 flex flex-col overflow-hidden">
+              {children}
+            </main>
+          </DeviceFrame>
+          <p className="hidden md:block mt-2.5 font-mono text-[0.6875rem] tracking-wide text-[#9E9EA6]">
+            SplitTap · Website Owner:{" "}
+            <span className="text-[#F6F5F0] font-semibold">Oishee</span>
+          </p>
+        </div>
       )}
     </div>
   );

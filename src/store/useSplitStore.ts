@@ -1252,7 +1252,7 @@ export function createBoardPresetState(stage: ShowcaseStage): SplitStoreState {
     activeStage: 4,
     present: {
       ...base.present,
-      activeFriendIds: ["rafi", "oishee", "sadaf", "tazwar", "nabil"],
+      activeFriendIds: ["oishee", "rafi", "sadaf", "tazwar", "nabil"],
       receiptStates: {
         ...base.present.receiptStates,
         "friday-dinner": {

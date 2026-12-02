@@ -128,10 +128,15 @@ export function ScannerStage() {
       {/* Top Viewfinder HUD */}
       <div className="relative z-10 flex items-center justify-between gap-2 px-1 py-1 shrink-0">
         <div className="flex items-center gap-2 min-w-0">
-          <h1 className="text-[1rem] font-bold tracking-tight text-[#F6F5F0]">
-            SplitTap
-          </h1>
-          <span className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] px-2 py-0.5 font-mono text-[0.625rem] uppercase tracking-wider text-[#D4D3CE]">
+          <div className="min-w-0">
+            <h1 className="text-[1rem] font-bold tracking-tight text-[#F6F5F0] leading-tight">
+              SplitTap
+            </h1>
+            <p className="font-mono text-[0.5625rem] uppercase tracking-[0.08em] text-[#9E9EA6] leading-tight">
+              Owner · Oishee
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] px-2 py-0.5 font-mono text-[0.625rem] uppercase tracking-wider text-[#D4D3CE] shrink-0">
             <span
               aria-hidden="true"
               className={`w-1.5 h-1.5 rounded-full ${

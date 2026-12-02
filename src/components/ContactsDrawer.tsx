@@ -303,7 +303,7 @@ export function ContactsDrawer({
                       type="text"
                       value={newName}
                       onChange={(e) => setNewName(e.target.value)}
-                      placeholder="Friend name (e.g. Oishee)"
+                      placeholder="Friend name (e.g. Tasnim)"
                       required
                       maxLength={24}
                       className="flex-1 min-w-0 min-h-8 rounded-md border border-white/15 bg-[#18181E] px-2.5 py-1 text-[1rem] md:text-[0.75rem] text-[#F6F5F0] placeholder:text-[#6E6E73] focus:border-white/40 focus:outline-none"
@@ -412,10 +412,14 @@ function DraggableContactPill({
           </span>
           <div className="min-w-0">
             <span className="block text-[0.75rem] font-semibold text-[#D4D3CE] truncate leading-tight">
-              {contact.shortName}
+              {contact.isSelf ? contact.name : contact.shortName}
             </span>
             <span className="block font-mono text-[0.5625rem] text-[#9E9EA6] truncate leading-tight">
-              {contact.isPinned ? "Always in" : "Seated"}
+              {contact.isSelf
+                ? "Owner · Always in"
+                : contact.isPinned
+                  ? "Always in"
+                  : "Seated"}
             </span>
           </div>
         </div>

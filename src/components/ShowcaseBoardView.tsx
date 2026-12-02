@@ -26,7 +26,7 @@ export function ShowcaseBoardView({ statusTime }: { statusTime: string }) {
               SplitTap · 4-Screen Architecture Board
             </h2>
             <p className="text-[0.75rem] text-[#9E9EA6]">
-              Flat 390×844 presentation canvas for HCI evaluation and Figma capture
+              Flat 390×844 presentation canvas · Website Owner: Oishee
             </p>
           </div>
           <span className="font-mono text-[0.6875rem] text-[#9E9EA6] tabular-nums">
